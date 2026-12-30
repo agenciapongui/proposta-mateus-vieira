@@ -1350,6 +1350,17 @@
     .calc-result-row:not(.highlight) { align-items: center; }
     .calc-result-row:not(.highlight) .calc-result-label { flex: 1; }
   }
+  @media (max-width: 640px) {
+    .territory-map { padding: 28px 20px; }
+    .territory-map-title { letter-spacing: 0.1em; margin-bottom: 20px; }
+    .territory-table th { font-size: 10px; letter-spacing: 0.05em; padding: 10px 6px 12px; }
+    .territory-table td { font-size: 14.5px; line-height: 1.35; padding: 14px 6px; }
+    .territory-table td:first-child { font-size: 15px; }
+    .territory-table th:first-child, .territory-table td:first-child { padding-left: 0; }
+    .territory-table th:last-child, .territory-table td:last-child { padding-right: 0; text-align: right; }
+    .territory-table .comp-low, .territory-table .comp-zero { letter-spacing: 0.04em; white-space: nowrap; }
+    .territory-summary { margin-top: 24px; padding-top: 22px; }
+  }
 </style>
 </head>
 <body>
